@@ -1,5 +1,6 @@
 import Autoplay, { AutoplayOptionsType } from "embla-carousel-autoplay";
-import useEmblaCarousel, { EmblaOptionsType } from "embla-carousel-react";
+import type { EmblaOptionsType } from "embla-carousel";
+import useEmblaCarousel from "embla-carousel-react";
 import Image, { StaticImageData } from "next/image";
 import React, { useCallback, useRef } from "react";
 
@@ -33,14 +34,18 @@ const Carousel: React.FC<CarouselProps> = ({ images }) => {
         <div className="embla__container h-[320px]">
           {images.map((image) => {
             return (
-              <div className="embla__slide">
+              <div className="embla__slide" key={image.src}>
                 <Image
+                  alt="Project screenshot"
                   quality={100}
                   placeholder="blur"
                   height={320}
-                  objectFit="contain"
                   src={image}
-                />
+                  style={{
+                    maxWidth: "100%",
+                    height: "auto",
+                    objectFit: "contain"
+                  }} />
               </div>
             );
           })}

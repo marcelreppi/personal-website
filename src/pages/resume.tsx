@@ -20,7 +20,7 @@ export const Resume: React.FC = () => {
       </div> */}
       <div className="space-y-10">
         <SectionTitle text="Experience" />
-        <div className="divide-y-1">
+        <div>
           <Activity
             id="jfrog"
             type="work"
@@ -48,7 +48,7 @@ export const Resume: React.FC = () => {
               "Handling production issues and customer escalations",
               "Contributing and maintaining company-wide shared libraries for frontend, backend and automation",
               "Lead developer for new AppTrust product presented at SwampUp November 2025 conference",
-              "Java, Node.js, Go, Python, TypeScript, Vue.js, K8s, Playwright, Cypress", "Coralogix", "Graphana"
+              "Java, Node.js, Go, Python, TypeScript, Vue.js, K8s, Playwright, Cypress, Coralogix, Grafana"
             ]}
           />
           <Activity
@@ -59,7 +59,7 @@ export const Resume: React.FC = () => {
                 Software Developer at{" "}
                 <a
                   className="link"
-                  href="https://icn.sap.com/"
+                  href="https://www.sap.com/germany/about/berlin.html#sap-innovation-center-potsdam"
                   target="_blank"
                   rel="noopener noreferrer"
                   data-umami-event="sap-resume"
@@ -130,7 +130,7 @@ export const Resume: React.FC = () => {
 
         <div>
           <SectionTitle text="Publications" />
-          <div className="divide-y-1">
+          <div>
             <Activity
               id="air-quality"
               type="publication"
@@ -184,7 +184,7 @@ export const Resume: React.FC = () => {
 
         <div>
           <SectionTitle text="Education" />
-          <div className="divide-y-1">
+          <div>
             <Activity
               id="master"
               type="degree"

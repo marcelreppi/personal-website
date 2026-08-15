@@ -75,14 +75,7 @@ const IndexPage: React.FC = () => {
             rel="noopener noreferrer"
             data-umami-event="github"
           >
-            <Image
-              quality={100}
-              layout="fixed"
-              width={32}
-              height={32}
-              src={githubIcon}
-              alt="GitHub Icon"
-            />
+            <Image quality={100} width={32} height={32} src={githubIcon} alt="GitHub Icon" />
           </a>
           <a
             href="https://www.linkedin.com/in/marcelreppi/"
@@ -92,12 +85,10 @@ const IndexPage: React.FC = () => {
           >
             <Image
               quality={100}
-              layout="fixed"
               width={32}
               height={32}
               src={linkedinIcon}
-              alt="LinkedIn Icon"
-            />
+              alt="LinkedIn Icon" />
           </a>
           <a
             href="https://twitter.com/marcelreppi"
@@ -105,14 +96,7 @@ const IndexPage: React.FC = () => {
             rel="noopener noreferrer"
             data-umami-event="twitter"
           >
-            <Image
-              quality={100}
-              layout="fixed"
-              width={32}
-              height={32}
-              src={twitterIcon}
-              alt="Twitter Icon"
-            />
+            <Image quality={100} width={32} height={32} src={twitterIcon} alt="Twitter Icon" />
           </a>
           <a
             target="_blank"
@@ -121,14 +105,7 @@ const IndexPage: React.FC = () => {
             onClick={linkToUncryptMailTo}
             data-umami-event="mail"
           >
-            <Image
-              quality={100}
-              layout="fixed"
-              width={32}
-              height={32}
-              src={mailIcon}
-              alt="Mail Icon"
-            />
+            <Image quality={100} width={32} height={32} src={mailIcon} alt="Mail Icon" />
           </a>
         </div>
       </div>

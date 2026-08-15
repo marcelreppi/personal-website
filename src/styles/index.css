@@ -1,6 +1,5 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+@config "../../tailwind.config.js";
 
 #__next {
   height: 100%;
@@ -33,7 +32,8 @@
   }
 
   h1 {
-    @apply text-xl md:text-2xl medium-font  text-center;
+    @apply text-xl md:text-2xl text-center;
+    font-family: metropolis-medium;
   }
 
   p {
@@ -51,7 +51,8 @@
   }
 
   .page-title {
-    @apply w-full medium-font text-center text-blue-700 text-3xl mb-12;
+    @apply w-full text-center text-blue-700 text-3xl mb-12;
+    font-family: metropolis-medium;
   }
 
   .badge {
@@ -79,4 +80,5 @@
   position: relative;
   flex: 0 0 100%;
   display: flex;
+  justify-content: center;
 }

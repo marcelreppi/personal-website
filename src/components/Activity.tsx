@@ -21,46 +21,22 @@ interface ActivityProps {
 function getActivityIcon(type: ActivityProps["type"]): React.ReactNode {
   switch (type) {
     case "work":
-      return (
-        <Image quality={100} layout="fixed" width={20} height={20} src={workIcon} alt="Work icon" />
-      );
+      return <Image quality={100} width={20} height={20} src={workIcon} alt="Work icon" />;
     case "tutor":
-      return (
-        <Image
-          quality={100}
-          layout="fixed"
-          width={20}
-          height={20}
-          src={tutorIcon}
-          alt="Tutor icon"
-        />
-      );
+      return <Image quality={100} width={20} height={20} src={tutorIcon} alt="Tutor icon" />;
     case "degree":
-      return (
-        <Image
-          quality={100}
-          layout="fixed"
-          width={20}
-          height={20}
-          src={degreeIcon}
-          alt="Degree icon"
-        />
-      );
+      return <Image quality={100} width={20} height={20} src={degreeIcon} alt="Degree icon" />;
     case "publication":
       return (
         <Image
           quality={100}
-          layout="fixed"
           width={20}
           height={20}
           src={publicationIcon}
-          alt="Publication icon"
-        />
+          alt="Publication icon" />
       );
     default:
-      return (
-        <Image quality={100} layout="fixed" width={20} height={20} src={workIcon} alt="Work icon" />
-      );
+      return <Image quality={100} width={20} height={20} src={workIcon} alt="Work icon" />;
   }
 }
 
@@ -82,12 +58,10 @@ const Activity: React.FC<ActivityProps> = ({ id, type, title, location, duration
           <div>
             <Image
               quality={100}
-              layout="fixed"
               width={20}
               height={20}
               src={locationIcon}
-              alt="Location icon"
-            />
+              alt="Location icon" />
           </div>
           <div>{location}</div>
         </div>
@@ -97,12 +71,10 @@ const Activity: React.FC<ActivityProps> = ({ id, type, title, location, duration
           <div>
             <Image
               quality={100}
-              layout="fixed"
               width={20}
               height={20}
               src={calendarIcon}
-              alt="Calendar icon"
-            />
+              alt="Calendar icon" />
           </div>
           <div>{duration}</div>
         </div>

@@ -18,14 +18,12 @@ export const About: React.FC = () => {
         <div className="flex shadow-custom rounded-lg">
           <Image
             quality={100}
-            layout="fixed"
             placeholder="blur"
             src={profilePicture}
             alt="Profile picture"
             width={256}
             height={256}
-            className="rounded-lg"
-          />
+            className="rounded-lg" />
         </div>
         <div className="space-y-6 text-lg">
           <p>

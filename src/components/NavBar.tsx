@@ -73,13 +73,14 @@ const NavBar: React.FC<NavBarProps> = ({}) => {
         >
           {navBarItems.map((x, i) => {
             return (
-              <NextLink href={x.href} key={i}>
-                <a
-                  className={`py-2 my-1 text-xl transition-colors border-b-2 border-white link--underline`}
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  {x.name}
-                </a>
+              <NextLink
+                href={x.href}
+                key={i}
+                className={`py-2 my-1 text-xl transition-colors border-b-2 border-white link--underline`}
+                onClick={() => setMobileMenuOpen(false)}>
+
+                {x.name}
+
               </NextLink>
             );
           })}

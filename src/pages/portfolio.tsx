@@ -43,14 +43,13 @@ export const Portfolio: React.FC = () => {
                 </div>
                 <div className="flex flex-col items-center space-y-1">
                   <a
-                    className="flex flex-wrap justify-center space-x-1 space-y-1"
+                    className="flex flex-wrap items-center justify-center gap-1"
                     target="_blank"
                     rel="noopener noreferrer"
                     href="https://chrome.google.com/webstore/detail/moodle-buddy/nomahjpllnbcpbggnpiehiecfbjmcaeo"
                     data-umami-event="moodlebuddy-chrome-stats"
                   >
                     <img
-                      className="mt-1"
                       src="https://img.shields.io/chrome-web-store/v/nomahjpllnbcpbggnpiehiecfbjmcaeo"
                       alt="Version"
                     />
@@ -64,17 +63,13 @@ export const Portfolio: React.FC = () => {
                     />
                   </a>
                   <a
-                    className="flex flex-wrap justify-center space-x-1 space-y-1"
+                    className="flex flex-wrap items-center justify-center gap-1"
                     target="_blank"
                     rel="noopener noreferrer"
                     href="https://addons.mozilla.org/en-US/firefox/addon/moodle-buddy/"
                     data-umami-event="moodlebuddy-firefox-stats"
                   >
-                    <img
-                      className="mt-1"
-                      src="https://img.shields.io/amo/v/moodle-buddy"
-                      alt="Version"
-                    />
+                    <img src="https://img.shields.io/amo/v/moodle-buddy" alt="Version" />
                     <img src="https://img.shields.io/amo/users/moodle-buddy" alt="Users" />
                     <img src="https://img.shields.io/amo/rating/moodle-buddy" alt="Ratings" />
                   </a>
@@ -95,13 +90,13 @@ export const Portfolio: React.FC = () => {
               >
                 <Image
                   quality={100}
-                  layout="fixed"
                   placeholder="blur"
                   height={50}
-                  objectFit="contain"
                   alt="SenSafety Logo"
                   src={sensafetyLogo}
-                />
+                  style={{
+                    objectFit: "contain"
+                  }} />
               </a>
               <div className="p-5 space-y-3 flex flex-col flex-grow">
                 <div className="text-xl leading-6 text-center">
@@ -154,7 +149,10 @@ export const Portfolio: React.FC = () => {
                       alt="Wordchain Logo"
                       src={wordchainLogo}
                       className="rounded-2xl"
-                    />
+                      style={{
+                        maxWidth: "100%",
+                        height: "auto"
+                      }} />
                   </a>
                 </div>
               </div>
