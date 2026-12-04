@@ -5,7 +5,6 @@ import Layout from "../components/Layout";
 // Hidden page: intentionally not linked from the navigation or any other page.
 // Used as the privacy policy URL for personal tooling (e.g. Google OAuth consent screen).
 
-const CONTACT_EMAIL = "marcelreppi@gmail.com";
 const LAST_UPDATED = "December 4, 2026";
 
 const Section: React.FC<{ title: string; children: React.ReactNode }> = ({ title, children }) => (
@@ -33,7 +32,8 @@ const Privacy: React.FC = () => {
 
         <Section title="Controller">
           <p>
-            Marcel Reppenhagen, Berlin, Germany. Contact: <a className="underline" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+            Marcel Reppenhagen, Berlin, Germany. Contact options are available on the{" "}
+            <a className="underline" href="/">homepage</a>.
           </p>
         </Section>
 
@@ -87,8 +87,8 @@ const Privacy: React.FC = () => {
           <p>
             Under the GDPR you have the right to access, rectify, erase and restrict the processing of your personal
             data, the right to data portability and the right to object. You also have the right to lodge a complaint
-            with a data protection supervisory authority. To exercise your rights, contact me at the email address
-            above.
+            with a data protection supervisory authority. To exercise your rights, contact me via
+            the contact options on the homepage.
           </p>
         </Section>
 
